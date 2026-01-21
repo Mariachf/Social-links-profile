@@ -37,13 +37,13 @@ main{
         color: hsl(0, 0%, 100%);
     }
     
-    h3{
+    h2{
         font-size: 13px;
         margin-top: 15px;
         color: hsl(75, 94%, 57%);
     }
 
-    h4{
+    h3{
         font-size: 11px;
         margin-top: 40px;
        color: hsl(0, 0%, 100%);
